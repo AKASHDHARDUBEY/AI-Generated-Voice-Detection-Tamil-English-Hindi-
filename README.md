@@ -1,6 +1,13 @@
 # AI Voice Detection API
 
+> 🏆 **Built for India AI Impact Buildathon 2026** - India's Biggest AI Hackathon with ₹4,00,000 Prize Pool | Organized by HCL GUVI & India AI Impact Summit
+
 REST API to detect whether a voice sample is AI-generated or Human.
+
+## 🎯 Problem Statement
+
+India faces 5,00,000+ scam calls daily, with ₹60+ crore lost to fraud. This API addresses **Challenge 1**: Build an AI-powered audio analyzer that detects spam and fraud calls in real-time.
+
 
 ## Supported Languages
 - Tamil
