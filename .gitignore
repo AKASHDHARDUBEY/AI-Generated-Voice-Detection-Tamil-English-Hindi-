@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# Model files (too large for git, regenerate with train_model.py)
+model/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
