@@ -52,9 +52,41 @@ x-api-key: voice2026key
 }
 ```
 
+## 🚀 Live Demo
+
+**API Endpoint:** `https://AkashDhar-voice-detector.hf.space/api/voice-detection`
+
+**API Docs:** `https://AkashDhar-voice-detector.hf.space/docs`
+
+---
+
+## Deployment (Hugging Face Spaces) ✅
+
+1. Push to GitHub
+2. Create a new Space at https://huggingface.co/spaces
+3. Select **Docker** SDK
+4. Connect GitHub repository
+5. Add secret: `API_KEY=voice2026key`
+6. Auto-deploys on push!
+
+**Live URL:** `https://AkashDhar-voice-detector.hf.space`
+
+---
+
 ## Deployment (Render)
 
 1. Push to GitHub
 2. Connect to Render
 3. Set environment variable: `API_KEY=voice2026key`
-4. Start command: `uvicorn app:app --host 0.0.0.0 --port 10000`
+4. Build command: `pip install -r requirements.txt && python train_model.py`
+5. Start command: `uvicorn app:app --host 0.0.0.0 --port 10000`
+
+---
+
+## Tech Stack
+
+- **Framework:** FastAPI
+- **ML Model:** wav2vec2-base (Facebook AI)
+- **Audio Processing:** Librosa, SoundFile
+- **Deployment:** Docker, Hugging Face Spaces
+- **Languages:** Python
